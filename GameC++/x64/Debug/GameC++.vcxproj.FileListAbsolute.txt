@@ -1,0 +1,3 @@
+C:\Users\Academy\source\repos\GameC++\x64\Debug\raylib.dll
+C:\Users\Academy\source\repos\GameC++\x64\Debug\glfw3.dll
+C:\Users\Academy\source\repos\GameC++\GameC++\x64\Debug\GameC++.vcxproj.Up2Date
